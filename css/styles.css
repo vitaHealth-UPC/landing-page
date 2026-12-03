@@ -1652,6 +1652,16 @@ body {
   height: 220px;
   border-radius: 18px;
   object-fit: cover;
+  border: 0;
+}
+
+.about-video-link:focus-visible .about-video-preview {
+  outline: 3px solid #1b3a75;
+  outline-offset: 2px;
+}
+
+.about-video-card h3 a {
+  color: inherit;
 }
 
 .about-video-kicker {
