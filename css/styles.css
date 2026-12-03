@@ -1655,6 +1655,11 @@ body {
   border: 0;
 }
 
+.about-team-card .about-video-preview {
+  object-fit: contain;
+  background: #2b426b;
+}
+
 .about-video-link:focus-visible .about-video-preview {
   outline: 3px solid #1b3a75;
   outline-offset: 2px;
